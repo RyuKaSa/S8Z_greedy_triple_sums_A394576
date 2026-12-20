@@ -18,6 +18,7 @@ Novelty label: **prior proof found after**.
 | Novelty | Prior proof found after (Goyal 2026-10-24, Sardesai 2026-12-14, both Lean) |
 
 - [problem.md](problem.md): the problem
+- [brick-wall-proof.pdf](brick-wall-proof.pdf): the original write-up (PDF, second version of 19 December 2026, with the correction about the earlier proofs). Section 2 is this problem
 - [solution.md](solution.md): the idea of the proof and how to read the Lean file
 - [verification.md](verification.md): what was checked, and by whom
 - [novelty.md](novelty.md): the earlier proof
