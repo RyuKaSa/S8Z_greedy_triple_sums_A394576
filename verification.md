@@ -24,6 +24,15 @@ The first line is a test (`#eval`): the first 30 terms, which agree with the dat
 - `conjecture3`: in each gap, d follows (100)^((B−1)/4) (110)^B (100)^(3(B−1)/4) 1, with B = 9^j.
 - The entry states Conjectures 2 and 3 only in words ("stable blocks", "exact binary structure of the gaps"). The Lean statements are precise versions of them, taken from the original attempt; their exact match with Thanh's wording was not checked beyond the entry.
 
+## Second AI review (Claude Opus 5.6, 2026-12-31): passed
+
+RyuKaSa left this review to Claude. It is an AI review in a new session. It is not a human review.
+
+- **Lean:** the file compiles again, with the same output.
+- **Statement:** `Greedy` and the three theorems were compared with the text of the OEIS entry. This closes the open point of the light check: the entry now gives exact formulas for S(k), E(k), G(k) and the word X^A Y^B X^C 1, and the Lean statements are the same with j = k − 1 for the blocks and j = k − 2 for the gaps.
+- **Note:** `conjecture2` gives d = 0 inside each block. That the blocks are maximal follows from `conjecture3`, because each gap starts and ends with d = 1.
+- **Independent test** (Python; the script is not in the repo): the greedy sequence to n = 112,000 has d in {0, 1}, and all blocks and gaps in this range are as stated.
+
 ## Level 3: human review (RyuKaSa)
 
-- **Status:** not yet.
+- **Status:** not done. RyuKaSa left this review to Claude (see "Second AI review" above).

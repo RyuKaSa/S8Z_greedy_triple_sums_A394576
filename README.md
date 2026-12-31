@@ -13,8 +13,8 @@ Novelty label: **prior proof found after**.
 | Check | Status |
 |---|---|
 | 1. Lean kernel | Passed (Lean 4.29.0, standard axioms only) |
-| 2. Statement fidelity (Claude, AI) | Light check: passed |
-| 3. Human review (RyuKaSa) | Not yet |
+| 2. Statement fidelity (Claude, AI) | Passed (two reviews) |
+| 3. Human review (RyuKaSa) | Not done (left to the second AI review) |
 | Novelty | Prior proof found after (Goyal 2026-10-24, Sardesai 2026-12-14, both Lean) |
 
 - [problem.md](problem.md): the problem
